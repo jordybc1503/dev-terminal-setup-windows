@@ -1,0 +1,16 @@
+# Personal overrides / backups
+*.local
+*.backup
+*.bak
+.config-backup-*/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
